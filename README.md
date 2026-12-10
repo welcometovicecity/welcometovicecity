@@ -1,5 +1,4 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=5B21B6&height=120&section=header" width="100%" alt="" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5B21B6&height=220&section=header&text=VICECITY&fontSize=70&fontColor=E9E0FF&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=VICECITY+BROADCAST+NETWORK&descSize=16&descAlign=50&descAlignY=58" width="100%" alt="VICECITY" />
 
 <div align="center">
 <pre>
