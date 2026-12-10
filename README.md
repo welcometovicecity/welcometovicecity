@@ -1,33 +1,29 @@
-```text
+<div align="center">
+<pre>
 ██╗   ██╗██╗ ██████╗███████╗ ██████╗██╗████████╗██╗   ██╗
 ██║   ██║██║██╔════╝██╔════╝██╔════╝██║╚══██╔══╝╚██╗ ██╔╝
 ██║   ██║██║██║     █████╗  ██║     ██║   ██║    ╚████╔╝
 ╚██╗ ██╔╝██║██║     ██╔══╝  ██║     ██║   ██║     ╚██╔╝
  ╚████╔╝ ██║╚██████╗███████╗╚██████╗██║   ██║      ██║
   ╚═══╝  ╚═╝ ╚═════╝╚══════╝ ╚═════╝╚═╝   ╚═╝      ╚═╝
-```
+</pre>
 
-\<p align="center">
-&#x20; \<samp>
-&#x20;   [ VICECITY BROADCAST NETWORK ]
-&#x20; \</samp>
-\</p>
+<samp>[ VICECITY BROADCAST NETWORK ]</samp>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1200&color=9D72FF&center=true&vCenter=true&width=650&lines=OFFENSIVE+SECURITY+%2F+LOW-LEVEL+DEVELOPMENT;REVERSE+ENGINEERING+%2F+SYSTEMS+RESEARCH;SIGNAL+DETECTED...+FREQUENCY+STABLE;WELCOME+TO+VICECITY](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=15\&duration=3500\&pause=1200\&color=9D72FF\&center=true\&vCenter=true\&width=650\&lines=OFFENSIVE+SECURITY+%2F+LOW-LEVEL+DEVELOPMENT;REVERSE+ENGINEERING+%2F+SYSTEMS+RESEARCH;SIGNAL+DETECTED...+FREQUENCY+STABLE;WELCOME+TO+VICECITY)." />
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1200&color=9D72FF&center=true&vCenter=true&width=650&lines=OFFENSIVE+SECURITY+%2F+LOW-LEVEL+DEVELOPMENT;REVERSE+ENGINEERING+%2F+SYSTEMS+RESEARCH;SIGNAL+DETECTED...+FREQUENCY+STABLE;WELCOME+TO+VICECITY" alt="Typing animation" />
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-TRANSMITTING-8B5CF6?style=flat-square&labelColor=0D0D12](https://img.shields.io/badge/STATUS-TRANSMITTING-8B5CF6?style=flat-square\&labelColor=0D0D12)" />
-&#x20; \<img src="[https://img.shields.io/badge/FREQUENCY-104.7_MHz-8B5CF6?style=flat-square&labelColor=0D0D12](https://img.shields.io/badge/FREQUENCY-104.7_MHz-8B5CF6?style=flat-square\&labelColor=0D0D12)" />
-&#x20; \<img src="[https://img.shields.io/badge/MODE-RESEARCH-8B5CF6?style=flat-square&labelColor=0D0D12](https://img.shields.io/badge/MODE-RESEARCH-8B5CF6?style=flat-square\&labelColor=0D0D12)" />
-\</p>
+<br>
+
+<img src="https://img.shields.io/badge/STATUS-TRANSMITTING-8B5CF6?style=flat-square&labelColor=0D0D12" alt="Status" />
+<img src="https://img.shields.io/badge/FREQUENCY-104.7_MHz-8B5CF6?style=flat-square&labelColor=0D0D12" alt="Frequency" />
+<img src="https://img.shields.io/badge/MODE-RESEARCH-8B5CF6?style=flat-square&labelColor=0D0D12" alt="Mode" />
+</div>
 
 ---
 
 ## `01 / TRANSMISSION`
 
-```text
+```
 > Establishing connection...
 > Signal acquired.
 > Identity verified.
@@ -50,15 +46,11 @@ Exploring the intersection of software, operating systems, networking, and secur
 
 ## `02 / RESEARCH FREQUENCIES`
 
-```text
-[ 01 ] Reverse Engineering
-[ 02 ] Exploit Development
-[ 03 ] Malware Analysis
-[ 04 ] Penetration Testing
-[ 05 ] Vulnerability Research
-[ 06 ] Linux & Systems
-[ 07 ] Network Security
-[ 08 ] Low-Level Programming
+```
+[ 01 ] Reverse Engineering     [ 05 ] Vulnerability Research
+[ 02 ] Exploit Development     [ 06 ] Linux & Systems
+[ 03 ] Malware Analysis        [ 07 ] Network Security
+[ 04 ] Penetration Testing     [ 08 ] Low-Level Programming
 ```
 
 ---
@@ -67,22 +59,15 @@ Exploring the intersection of software, operating systems, networking, and secur
 
 **LANGUAGES**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,python,assembly,bash,js,ts,php,powershell,sql](https://skillicons.dev/icons?i=c,python,assembly,bash,js,ts,php,powershell,sql)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=c,python,asm,bash,js,ts,php,powershell,sql&theme=dark" alt="Languages" />
 
 **DEVELOPMENT**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nextjs,laravel,django,flask,tailwind,wordpress](https://skillicons.dev/icons?i=nodejs,nextjs,laravel,django,flask,tailwind,wordpress)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=nodejs,nextjs,laravel,django,flask,tailwind,wordpress&theme=dark" alt="Development" />
 
 **DATA & AUTOMATION**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
-&#x20; Pandas · Data Processing · Scripting
-\</p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /> &nbsp; `Pandas` · `Data Processing` · `Scripting`
 
 ---
 
@@ -90,25 +75,21 @@ Exploring the intersection of software, operating systems, networking, and secur
 
 **LINUX DISTRIBUTIONS**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,redhat,fedora](https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,redhat,fedora)" /> \</p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,redhat,fedora&theme=dark" alt="Linux distributions" />
 
 `Kali` · `Parrot` · `BlackArch` · `Gentoo` · `CentOS` · `Linux Mint`
 
 **SECURITY & ANALYSIS**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square\&logo=burpsuite\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ghidra-5B6D8C?style=flat-square](https://img.shields.io/badge/Ghidra-5B6D8C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/x64dbg-333333?style=flat-square](https://img.shields.io/badge/x64dbg-333333?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Wazuh-4B2E83?style=flat-square](https://img.shields.io/badge/Wazuh-4B2E83?style=flat-square)" />
-\</p>
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Ghidra-5B6D8C?style=flat-square" alt="Ghidra" />
+<img src="https://img.shields.io/badge/x64dbg-333333?style=flat-square" alt="x64dbg" />
+<img src="https://img.shields.io/badge/Wazuh-4B2E83?style=flat-square" alt="Wazuh" />
 
 **INFRASTRUCTURE & DEVELOPMENT**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,vscode](https://skillicons.dev/icons?i=docker,git,github,vscode)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark" alt="Infrastructure" />
 
 `Cisco` · `pfSense` · `KVM / Virtual Machine Manager` · `VirtualBox` · `VMware Workstation` · `DBeaver` · `Sublime Text` · `Notepad++`
 
@@ -116,29 +97,24 @@ Exploring the intersection of software, operating systems, networking, and secur
 
 ## `05 / SIGNAL ACTIVITY`
 
-\<p align="center">
-&#x20; \<img height="155" src="[https://github-readme-stats.vercel.app/api?username=welcometovicecity&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD](https://github-readme-stats.vercel.app/api?username=welcometovicecity\&show_icons=true\&hide_border=true\&bg_color=0D0D12\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C4B5FD)" />
-&#x20; \<img height="155" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=welcometovicecity&layout=compact&hide_border=true&bg_color=0D0D12&title_color=A78BFA&text_color=C4B5FD](https://github-readme-stats.vercel.app/api/top-langs/?username=welcometovicecity\&layout=compact\&hide_border=true\&bg_color=0D0D12\&title_color=A78BFA\&text_color=C4B5FD)" />
-\</p>
+<div align="center">
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=welcometovicecity&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD" alt="GitHub stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=welcometovicecity&layout=compact&hide_border=true&bg_color=0D0D12&title_color=A78BFA&text_color=C4B5FD" alt="Top languages" />
+</div>
 
 ---
 
 ## `06 / EXTERNAL FREQUENCIES`
 
-\<p>   \<a href="[https://www.hackthebox.com/](https://www.hackthebox.com/)">     \<img src="[https://img.shields.io/badge/HACK_THE_BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/HACK_THE_BOX-9FEF00?style=for-the-badge\&logo=hackthebox\&logoColor=black)" />   \</a>   \<a href="[https://tryhackme.com/](https://tryhackme.com/)">     \<img src="[https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge\&logo=tryhackme\&logoColor=white)" />   \</a> \</p>
+<a href="https://www.hackthebox.com/"><img src="https://img.shields.io/badge/HACK_THE_BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box" /></a>
+<a href="https://tryhackme.com/"><img src="https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
 
 ---
 
-\<p align="center">
-&#x20; \<samp>
-&#x20;   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-&#x20; \</samp>
-\</p>
+<div align="center">
+<samp>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</samp>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=4000&pause=2000&color=8B5CF6&center=true&vCenter=true&width=500&lines=END+OF+TRANSMISSION.;STAY+CURIOUS.+STAY+UNDERGROUND](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=13\&duration=4000\&pause=2000\&color=8B5CF6\&center=true\&vCenter=true\&width=500\&lines=END+OF+TRANSMISSION.;STAY+CURIOUS.+STAY+UNDERGROUND)." />
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=4000&pause=2000&color=8B5CF6&center=true&vCenter=true&width=500&lines=END+OF+TRANSMISSION.;STAY+CURIOUS.+STAY+UNDERGROUND" alt="End of transmission" />
 
-\<p align="center">
-&#x20; \<sub>VICECITY NETWORK © 2026 · ALL SIGNALS RESERVED\</sub>
-\</p>
+<sub>VICECITY NETWORK © 2026 · ALL SIGNALS RESERVED</sub>
+</div>
