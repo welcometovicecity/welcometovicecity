@@ -10,7 +10,7 @@
   ╚═══╝  ╚═╝ ╚═════╝╚══════╝ ╚═════╝╚═╝   ╚═╝      ╚═╝
 </pre>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1200&color=9D72FF&center=true&vCenter=true&width=650&lines=OFFENSIVE+SECURITY+%2F+LOW-LEVEL+DEVELOPMENT;REVERSE+ENGINEERING+%2F+SYSTEMS+RESEARCH;SIGNAL+DETECTED...+FREQUENCY+STABLE;WELCOME+TO+VICECITY" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1200&color=9D72FF&center=true&vCenter=true&width=650&lines=OFFENSIVE+SECURITY+%2F+LOW-LEVEL+DEVELOPMENT;REVERSE+ENGINEERING+%2F+OFFENSIVE+SECURITY;SIGNAL+DETECTED...+FREQUENCY+STABLE;WELCOME+TO+VICECITY" alt="Typing animation" />
 
 <br>
 
@@ -21,5 +21,3 @@
 
 <br>
 
-```
-> Signal acquired. Identity verified.
